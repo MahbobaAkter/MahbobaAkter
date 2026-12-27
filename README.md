@@ -10,6 +10,14 @@ I like making things that people really use. I even run a small services busines
 
 My projects are pinned below 👇
 
+## ☕ Plot twist
+
+A real conversation with my brain:
+
+<p align="center">
+  <img src="mahboba-cafe-chat.svg" width="100%" alt="My brain: you had 6 coffees today. Me: 7. My brain: you need to stop. Me: relax, I have a plan. My brain: finally, switching to tea? Me: we're opening our own café. My brain: that is not what I meant. My brain left the chat. Grinsa Café joined the chat. Oulu, Finland, opening soon.">
+</p>
+
 ## 🗺️ Quest log
 
 | | Quest | Status |
@@ -18,7 +26,7 @@ My projects are pinned below 👇
 | ⚔️ | **Side quest:** run a real business and keep improving its website | in progress |
 | 🎥 | **Bonus quest:** make videos about tech and life in Finland | recording |
 | 🐛 | **Daily quest:** fix one bug without making two new ones | failed again |
-| ☕ | **Hidden quest:** drink less coffee | declined |
+| ☕ | **Hidden quest:** drink less coffee | failed. opening Grinsa Café instead |
 
 ## 🎒 My inventory
 
@@ -44,7 +52,7 @@ You opened it. I knew you would.
 
 > I balance my code, creativity, and caffeine perfectly ☕💻
 
-Now you know too much, so you have two choices: say hello, or bring coffee.
+Now you know too much, so you have two choices: say hello, or come and have a coffee at Grinsa Café in Oulu. Opening soon.
 
 </details>
 
