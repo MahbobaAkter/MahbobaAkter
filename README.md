@@ -6,7 +6,7 @@
 
 By day I'm a final-year ICT student at OAMK in Oulu, Finland. The rest of the time I'm building something, breaking it, and fixing it again.
 
-I like making things that people really use. I even run a small services business and a cafe here in Oulu,Finland 
+I like making things that people really use. I even run a small services business here in Oulu. There's another business coming too, but my brain is still angry about it.
 
 ## 🎒 My inventory
 
@@ -50,7 +50,7 @@ You opened it. I knew you would.
 
 > I balance my code, creativity, and caffeine perfectly ☕💻
 
-Now you know too much, so you have two choices: say hello, or come and have a coffee at Grinsa Café in Oulu. Opening soon.
+Now you know too much, so you have two choices: say hello, or come and have a coffee at Grinsa Café in Oulu.
 
 </details>
 
