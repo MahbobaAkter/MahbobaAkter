@@ -4,38 +4,56 @@
 
 ## Hi, I'm Mahboba 👋
 
-I'm a final-year ICT student at OAMK in Oulu, Finland. I like making things that people really use, and I learn best by building them. I also run a small services business in Oulu, and I made its website.
+By day I'm a final-year ICT student at OAMK in Oulu, Finland. The rest of the time I'm building something, breaking it, and fixing it again.
+
+I like making things that people really use. I even run a small services business here in Oulu, and I made its website.
 
 My projects are pinned below 👇
 
-## Skills and tools
+## 🗺️ Quest log
 
-**Web**
+| | Quest | Status |
+|---|---|---|
+| ⭐ | **Main quest:** finish my ICT degree | final level |
+| ⚔️ | **Side quest:** run a real business and keep improving its website | in progress |
+| 🎥 | **Bonus quest:** make videos about tech and life in Finland | recording |
+| 🐛 | **Daily quest:** fix one bug without making two new ones | failed again |
+| ☕ | **Hidden quest:** drink less coffee | declined |
 
-![React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS](https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind&perline=7)
+## 🎒 My inventory
 
-**Backend and data**
+<p align="center">
+  <img src="mahboba-inventory.svg" width="100%" alt="Skills: React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind, Node.js, Supabase, PostgreSQL, MySQL, Kotlin, Android, Python, Java, C#, Git, Figma, Netlify, Claude, and coffee.">
+</p>
 
-![Node.js, Supabase, PostgreSQL, MySQL](https://skillicons.dev/icons?i=nodejs,supabase,postgres,mysql)
+<details>
+<summary><b>🤖 How do I use AI?</b></summary>
+<br>
 
-**Mobile and other languages**
+I use Claude for planning, coding and learning. I've also used Lovable, and Ikon AI at the AURO.RA Fall 2026 startup sprint in Oulu.
 
-![Kotlin, Android Studio, Python, Java, C#](https://skillicons.dev/icons?i=kotlin,androidstudio,python,java,cs)
+I test and review what AI gives me before I use it. It's a great teammate, but I'm still the one who gets the blame.
 
-**Everyday tools**
+</details>
 
-![Git, GitHub, VS Code, Figma, Netlify](https://skillicons.dev/icons?i=git,github,vscode,figma,netlify)
+<details>
+<summary><b>🔒 top_secret.txt (please don't open)</b></summary>
+<br>
 
-**AI tools**
-
-I use Claude for planning, coding and learning. I've also used Lovable, and Ikon AI at the AURO.RA Fall 2026 startup sprint in Oulu. I test and review what AI gives me before I use it.
-
-## Say hello
-
-📫 aktermstmahbobaakter@gmail.com
-
-🎥 I make videos about tech and my life in Finland on [YouTube](https://www.youtube.com/channel/UCu1vgZnE4T5Op1PeX-lo3Fg)
-
-## Fun fact
+You opened it. I knew you would.
 
 > I balance my code, creativity, and caffeine perfectly ☕💻
+
+Now you know too much, so you have two choices: say hello, or bring coffee.
+
+</details>
+
+## 📬 Say hello
+
+**Email:** aktermstmahbobaakter@gmail.com
+
+**YouTube:** [come and watch](https://www.youtube.com/channel/UCu1vgZnE4T5Op1PeX-lo3Fg)
+
+<p align="center">
+  <img src="mahboba-ending.svg" width="100%" alt="Continue? Insert coffee. Thanks for visiting, now go build something fun.">
+</p>
