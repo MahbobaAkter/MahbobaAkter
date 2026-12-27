@@ -1,48 +1,41 @@
-
-<h1 align="center">HEY 👋 I'm MAHBOBA </h1>
-<h3 align="center">3rd Year ICT Student at OAMK | Full-Stack Developer in Progress | Creative Tech Enthusiast </h3>
-
-
-  <p align="center">
-  <img src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/code.gif" width="600" alt="coding animation">
-</p>
-
-
-
-
 <p align="center">
-I’m passionate about combining <b>technology, creativity, and design</b> to build meaningful digital experiences.  
-My goal is to become a skilled <b>Full-Stack Developer</b> capable of developing complete, real-world solutions —  
-from intuitive user interfaces to powerful backend systems — while also growing as a <b>tech content creator</b> and entrepreneur.
+  <img src="mahboba-hacker.svg" width="100%" alt="An anime hacker types while a terminal introduces Mahboba: final-year ICT student in Oulu, Finland. Runs on coffee.">
 </p>
 
+## Hi, I'm Mahboba 👋
 
----
+I'm a final-year ICT student at OAMK in Oulu, Finland. I like making things that people really use, and I learn best by building them. I also run a small services business in Oulu, and I made its website.
 
-- 🌱 I’m currently learning **React, Node.js, Python and Kotlin**
-- 💻 Working on **WebApp** (mobile + web) that blends smart functionality with a clean, modern design. 
-- 🎥 I create lifestyle & tech content on **YouTube / Instagram** ,sharing my journey in Finland and my growth in tech. 
-- 🚀 Passionate about building future ventures in **Tech, Design, and Business**, where creativity meets innovation.  
-- 📫 Reach me: **aktermstmahbobaakter@gmail.com**
-- 🌍 From: **Oulu, Finland **
+My projects are pinned below 👇
 
----
+## Skills and tools
 
-### 🌐 Connect with me
-<p align="left">
-<a href="   "><img src="https://img.shields.io/badge/-LinkedIn-blue?logo=linkedin&style=for-the-badge"></a>
-<a href="https://www.youtube.com/channel/UCu1vgZnE4T5Op1PeX-lo3Fg"><img src="https://img.shields.io/badge/-YouTube-red?logo=youtube&style=for-the-badge"></a>
-<a href="  "><img src="https://img.shields.io/badge/-Instagram-purple?logo=instagram&style=for-the-badge"></a>
-</p>
+**Web**
 
----
+![React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS](https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind&perline=7)
 
-### 🛠️ Languages and Tools
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,js,html,css,python,java,git,c#,figma,mysql,androidstudio,vscode" />
-</p>
+**Backend and data**
 
----
+![Node.js, Supabase, PostgreSQL, MySQL](https://skillicons.dev/icons?i=nodejs,supabase,postgres,mysql)
 
-### ⚡ Fun Fact
+**Mobile and other languages**
+
+![Kotlin, Android Studio, Python, Java, C#](https://skillicons.dev/icons?i=kotlin,androidstudio,python,java,cs)
+
+**Everyday tools**
+
+![Git, GitHub, VS Code, Figma, Netlify](https://skillicons.dev/icons?i=git,github,vscode,figma,netlify)
+
+**AI tools**
+
+I use Claude for planning, coding and learning. I've also used Lovable, and Ikon AI at the AURO.RA Fall 2026 startup sprint in Oulu. I test and review what AI gives me before I use it.
+
+## Say hello
+
+📫 aktermstmahbobaakter@gmail.com
+
+🎥 I make videos about tech and my life in Finland on [YouTube](https://www.youtube.com/channel/UCu1vgZnE4T5Op1PeX-lo3Fg)
+
+## Fun fact
+
 > I balance my code, creativity, and caffeine perfectly ☕💻
